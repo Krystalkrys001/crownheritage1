@@ -572,7 +572,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return 'Our products range from ₦1,900 to ₦25,000. Which product are you interested in?';
         }
         if (msg.includes('car wash')) {
-            return 'Car Wash is available in 1L (₦2,800), 4L (₦4,700), and 25L (₦22,000). Would you like to order?';
+            return 'Car Wash is available in 1L (₦2,800), 4L (₦5,000), and 25L (₦22,000). Would you like to order?';
         }
         if (msg.includes('delivery') || msg.includes('shipping')) {
             return 'We deliver nationwide! Delivery takes 2-5 business days. WhatsApp us at +2347034914366 for details.';

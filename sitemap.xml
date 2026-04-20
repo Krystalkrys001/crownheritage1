@@ -1,16 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://yoursite.netlify.app/</loc>
+    <loc>https://chproduct.ng/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://yoursite.netlify.app/carwash.html</loc>
+    <loc>https://chproduct.ng/carwash.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://yoursite.netlify.app/bleach.html</loc>
+    <loc>https://chproduct.ng/bleach.html</loc>
     <priority>0.8</priority>
   </url>
-  <!-- Add all your pages -->
+  <url>
+    <loc>https://chproduct.ng/liquid.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chproduct.ng/dish.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chproduct.ng/floor.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chproduct.ng/odour.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chproduct.ng/scouring.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chproduct.ng/handwash.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chproduct.ng/handsan.html</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>
